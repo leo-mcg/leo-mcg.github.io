@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Use your own domain · Good Pages Studio</title>
+  <meta name="description" content="How to connect a domain your charity already owns to your free Good Pages Studio website. Two options: point the domain at your site, or forward it.">
+  <meta name="theme-color" content="#FBF6EC">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://leo-mcg.github.io/domains/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=gps2">
+  <link rel="stylesheet" href="domains.css?v=1">
+  <script src="../script.js?v=gps1" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="https://goodpagesstudio.github.io/" aria-label="Good Pages Studio, home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41C12 32.5 5.5 25.6 5.5 17.6 5.5 12 9.8 8 15 8c3.9 0 7 2.2 9 5.4C26 10.2 29.1 8 33 8c5.2 0 9.5 4 9.5 9.6 0 8-6.5 14.9-18.5 23.4z" fill="none" stroke="#D9674E" stroke-width="2.6" stroke-linejoin="round"/><path d="M24 34V19" stroke="#1F3D2B" stroke-width="2" stroke-linecap="round"/><path d="M24 24c-3.5-.2-6-2.6-6.3-6 3.4.1 6 2.4 6.3 6zM24 21c3.3-.4 5.4-2.8 5.6-6-3.2.3-5.4 2.6-5.6 6zM24 29c3-.3 5-2.4 5.2-5.3-3 .2-5 2.3-5.2 5.3z" fill="#1F3D2B"/></svg>
+        <span class="logo-text"><span class="logo-name">Good Pages Studio</span><span class="logo-sub">Free web design studio for charities</span></span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li class="hide-sm"><a href="https://goodpagesstudio.github.io/#how">How it works</a></li>
+          <li class="hide-sm"><a href="https://goodpagesstudio.github.io/#get">What you get</a></li>
+          <li class="hide-sm"><a href="https://goodpagesstudio.github.io/#work">Our work</a></li>
+          <li class="hide-sm"><a href="https://goodpagesstudio.github.io/#qualify">Who qualifies</a></li>
+          <li><a class="btn btn-primary btn-sm" href="https://goodpagesstudio.github.io/#request"><span class="hide-xs">Request a free site</span><span class="show-xs">Request</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <section class="doc-hero" id="top">
+      <div class="wrap doc-narrow">
+        <p class="eyebrow">Help for clients</p>
+        <h1>Use your own <em>domain.</em></h1>
+        <p class="lede">Already own a domain for your charity, like <span class="mono">yourcharity.org</span>? You can use it with the free website we built for you. This page walks you through it.</p>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <div class="wrap doc-narrow">
+        <div class="policy">
+          <p class="kicker">Our policy</p>
+          <p>We don't sell or buy domains. But if your charity already owns one, we'll connect it to your free site at no cost.</p>
+        </div>
+
+        <div class="option-cards">
+          <a class="option-card" href="#option-1">
+            <span class="option-tag">Recommended</span>
+            <strong>Option 1: Point your domain at your site</strong>
+            <span>Visitors see your own address in the browser.</span>
+          </a>
+          <a class="option-card" href="#option-2">
+            <span class="option-tag">Easiest</span>
+            <strong>Option 2: Forward your domain</strong>
+            <span>One setting at your provider. The address bar will show our address.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPTION 1 -->
+    <section class="doc-section section-tint" id="option-1" aria-labelledby="opt1-title">
+      <div class="wrap doc-narrow">
+        <div class="section-head">
+          <p class="kicker">Option 1 · Recommended</p>
+          <h2 id="opt1-title">Point your domain <em>at your site.</em></h2>
+          <p class="section-note">Your domain stays in the address bar, so visitors always see your own address. You add a few records at your domain provider, then tell us.</p>
+        </div>
+
+        <ol class="doc-steps">
+          <li>
+            <h3>Add four A records for your root domain</h3>
+            <p>At your domain provider, open your domain's DNS settings and add these four <strong>A</strong> records with the host <code>@</code>. The <strong>AAAA</strong> records are optional; they add support for newer IPv6 connections.</p>
+
+            <div class="table-wrap">
+              <table class="records">
+                <caption>Records to add at your domain provider</caption>
+                <thead>
+                  <tr><th scope="col">Type</th><th scope="col">Host</th><th scope="col">Value</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>A</td><td><code>@</code></td><td><code>185.199.108.153</code></td></tr>
+                  <tr><td>A</td><td><code>@</code></td><td><code>185.199.109.153</code></td></tr>
+                  <tr><td>A</td><td><code>@</code></td><td><code>185.199.110.153</code></td></tr>
+                  <tr><td>A</td><td><code>@</code></td><td><code>185.199.111.153</code></td></tr>
+                  <tr class="optional"><td>AAAA <span class="opt-label">optional</span></td><td><code>@</code></td><td><code>2606:50c0:8000::153</code></td></tr>
+                  <tr class="optional"><td>AAAA <span class="opt-label">optional</span></td><td><code>@</code></td><td><code>2606:50c0:8001::153</code></td></tr>
+                  <tr class="optional"><td>AAAA <span class="opt-label">optional</span></td><td><code>@</code></td><td><code>2606:50c0:8002::153</code></td></tr>
+                  <tr class="optional"><td>AAAA <span class="opt-label">optional</span></td><td><code>@</code></td><td><code>2606:50c0:8003::153</code></td></tr>
+                  <tr><td>CNAME</td><td><code>www</code></td><td><code>leo-mcg.github.io</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-hint">Tip: you can select any value in the table and copy it.</p>
+          </li>
+
+          <li>
+            <h3>Add a CNAME record for www</h3>
+            <p>Add a <strong>CNAME</strong> record with the host <code>www</code> pointing to <code>leo-mcg.github.io</code> (the last row of the table). This makes <span class="mono">www.yourcharity.org</span> work too.</p>
+          </li>
+
+          <li>
+            <h3>Remove old records for @ and www</h3>
+            <p>If there are old <strong>A</strong>, <strong>AAAA</strong> or <strong>CNAME</strong> records for <code>@</code> or <code>www</code> that point somewhere else (for example Google Sites, Wix, or your provider's parking page), remove them so they don't conflict with the new ones.</p>
+            <p class="callout"><strong>Don't touch your MX records.</strong> MX records handle your email. Leave them exactly as they are and your email keeps working.</p>
+          </li>
+
+          <li>
+            <h3>Email us your domain</h3>
+            <p>Once the records are saved, <a href="https://goodpagesstudio.github.io/#request">email us</a> and tell us your domain and which site it's for. We'll connect it to your site and turn on HTTPS (the padlock in the browser).</p>
+            <p>DNS changes can take a few hours to spread across the internet, and sometimes up to 48 hours.</p>
+          </li>
+        </ol>
+
+        <div class="providers">
+          <h3 class="providers-title">Step-by-step guides by provider</h3>
+          <p class="providers-note">Pick your domain provider. Each guide links to that provider's official help page.</p>
+
+          <details class="provider">
+            <summary>GoDaddy</summary>
+            <div class="provider-body">
+              <ol>
+                <li>Sign in to your GoDaddy <strong>Domain Portfolio</strong>.</li>
+                <li>Select your domain to open its <strong>Domain Settings</strong> page.</li>
+                <li>Select <strong>DNS</strong> to view your DNS records.</li>
+                <li>Select <strong>Add New Record</strong>, then select <strong>A</strong> from the <strong>Type</strong> menu.</li>
+                <li>For <strong>Name</strong>, enter <code>@</code>. For <strong>Value</strong>, enter the first IP address from the table above. Select <strong>Save</strong>.</li>
+                <li>Repeat for the other three A records (and the AAAA records, if you want them).</li>
+                <li>For www: select <strong>Add New Record</strong>, select <strong>CNAME</strong> from the <strong>Type</strong> menu, enter <code>www</code> for <strong>Name</strong> and <code>leo-mcg.github.io</code> for <strong>Value</strong>, then select <strong>Save</strong>.</li>
+                <li>Remove any old A, AAAA or CNAME records for <code>@</code> or <code>www</code> that point elsewhere. Leave MX records alone.</li>
+              </ol>
+              <p class="doc-links">GoDaddy help: <a href="https://www.godaddy.com/help/add-or-edit-an-a-record-42546" target="_blank" rel="noopener">Add or edit an A record</a> · <a href="https://www.godaddy.com/help/add-a-cname-record-19236" target="_blank" rel="noopener">Add a CNAME record</a></p>
+            </div>
+          </details>
+
+          <details class="provider">
+            <summary>Namecheap</summary>
+            <div class="provider-body">
+              <ol>
+                <li>Sign in to your Namecheap account.</li>
+                <li>Select <strong>Domain List</strong> from the left sidebar and click <strong>Manage</strong> next to your domain.</li>
+                <li>Open the <strong>Advanced DNS</strong> tab.</li>
+                <li>In the <strong>Host Records</strong> section, click <strong>Add New Record</strong>.</li>
+                <li>Select <strong>A Record</strong> for <strong>Type</strong>, enter <code>@</code> for <strong>Host</strong>, and enter the first IP address from the table above. Save it with the green checkmark icon.</li>
+                <li>Repeat for the other three A records (and the AAAA records, if you want them).</li>
+                <li>For www: click <strong>Add New Record</strong>, select <strong>CNAME Record</strong> for <strong>Type</strong>, enter <code>www</code> for <strong>Host</strong> and <code>leo-mcg.github.io</code> for <strong>Value</strong>, then save.</li>
+                <li>Remove any conflicting records for the same host, such as old URL Redirect, A or CNAME records. Leave MX records alone.</li>
+              </ol>
+              <p class="doc-links">Namecheap help: <a href="https://www.namecheap.com/support/knowledgebase/article.aspx/319/2237/how-can-i-set-up-an-a-address-record-for-my-domain/" target="_blank" rel="noopener">How can I set up an A (address) record for my domain?</a> · <a href="https://www.namecheap.com/support/knowledgebase/article.aspx/9646/2237/how-to-create-a-cname-record-for-your-domain/" target="_blank" rel="noopener">How to create a CNAME record for your domain</a></p>
+            </div>
+          </details>
+
+          <details class="provider">
+            <summary>Squarespace Domains <span class="summary-note">(includes former Google Domains)</span></summary>
+            <div class="provider-body">
+              <p>If you bought your domain from Google Domains, it is now managed by Squarespace, so these steps apply to you too.</p>
+              <ol>
+                <li>Open your domains dashboard and click your domain name.</li>
+                <li>Click <strong>DNS</strong>, and then click <strong>DNS Settings</strong>.</li>
+                <li>Scroll down to <strong>Custom Records</strong> and click <strong>Add record</strong>. You may be asked to enter your password or confirm with two-factor authentication.</li>
+                <li>In the <strong>Type</strong> dropdown menu, select <strong>A</strong>.</li>
+                <li>In the <strong>Name</strong> field, enter <code>@</code>. In the <strong>IP Address</strong> field, enter the first IP address from the table above. Click <strong>Save</strong>.</li>
+                <li>Repeat for the other three A records (and the AAAA records, if you want them).</li>
+                <li>For www: click <strong>Add record</strong>, select <strong>CNAME</strong> in the <strong>Type</strong> dropdown menu, enter <code>www</code> in the <strong>Name</strong> field and <code>leo-mcg.github.io</code> in the <strong>Data</strong> field, then click <strong>Save</strong>.</li>
+                <li>If you see Squarespace default records or other old records for <code>@</code> or <code>www</code> that point to a Squarespace site or elsewhere, remove them. Leave MX records alone.</li>
+              </ol>
+              <p class="doc-links">Squarespace help: <a href="https://support.squarespace.com/hc/en-us/articles/31119879125645-DNS-records-for-web-hosting" target="_blank" rel="noopener">DNS records for web hosting</a> · <a href="https://support.squarespace.com/hc/en-us/articles/360002101888" target="_blank" rel="noopener">Edit your domain's DNS records</a> · <a href="https://support.squarespace.com/hc/en-us/articles/17131164996365-About-the-Google-Domains-migration-to-Squarespace" target="_blank" rel="noopener">About the Google Domains migration to Squarespace</a></p>
+            </div>
+          </details>
+
+          <details class="provider">
+            <summary>Cloudflare</summary>
+            <div class="provider-body">
+              <p class="callout"><strong>Important:</strong> every A, AAAA and CNAME record you add for us must be set to <strong>DNS only</strong> (the grey cloud), with the proxy turned off. If a record is proxied (orange cloud), it can stop your domain from connecting to your site.</p>
+              <ol>
+                <li>In the Cloudflare dashboard, go to the <strong>DNS Records</strong> page for your domain.</li>
+                <li>Select <strong>Add record</strong>.</li>
+                <li>Choose <strong>A</strong> as the record <strong>Type</strong>.</li>
+                <li>For the name, enter <code>@</code>. For the address, enter the first IP address from the table above.</li>
+                <li>Set <strong>Proxy status</strong> to <strong>DNS only</strong> (grey cloud), then select <strong>Save</strong>.</li>
+                <li>Repeat for the other three A records (and the AAAA records, if you want them).</li>
+                <li>For www: select <strong>Add record</strong>, choose <strong>CNAME</strong>, enter <code>www</code> as the name and <code>leo-mcg.github.io</code> as the target, set <strong>Proxy status</strong> to <strong>DNS only</strong>, and select <strong>Save</strong>.</li>
+                <li>Remove any old A, AAAA or CNAME records for <code>@</code> or <code>www</code> that point elsewhere. Leave MX records alone.</li>
+              </ol>
+              <p class="doc-links">Cloudflare docs: <a href="https://developers.cloudflare.com/dns/manage-dns-records/how-to/create-dns-records/" target="_blank" rel="noopener">Manage DNS records</a> · <a href="https://developers.cloudflare.com/dns/proxy-status/" target="_blank" rel="noopener">Proxy status</a></p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPTION 2 -->
+    <section class="doc-section" id="option-2" aria-labelledby="opt2-title">
+      <div class="wrap doc-narrow">
+        <div class="section-head">
+          <p class="kicker">Option 2 · Easiest</p>
+          <h2 id="opt2-title">Forward your domain.</h2>
+          <p class="section-note">Most domain providers have a forwarding (or redirect) setting. It sends anyone who types your domain to your Good Pages site.</p>
+        </div>
+        <ol class="doc-steps">
+          <li>
+            <h3>Find the forwarding setting</h3>
+            <p>At your domain provider, look for <strong>domain forwarding</strong> or <strong>redirect</strong> for your domain.</p>
+          </li>
+          <li>
+            <h3>Enter your Good Pages address</h3>
+            <p>Set the destination to your site's Good Pages address, the link we sent you (for example <span class="mono">leo-mcg.github.io/your-site/</span>).</p>
+          </li>
+          <li>
+            <h3>Choose a permanent redirect, with no masking</h3>
+            <p>Choose a <strong>permanent (301)</strong> redirect. Don't choose masking or framing, which loads our site inside a frame on your domain.</p>
+          </li>
+        </ol>
+        <p class="callout"><strong>The downside:</strong> after the redirect, the address bar will show our address (for example <span class="mono">leo-mcg.github.io/your-site/</span>) instead of your own domain. If you'd like visitors to see your own address, use Option 1.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="doc-section section-tint" id="faq" aria-labelledby="faq-title">
+      <div class="wrap doc-narrow">
+        <div class="section-head">
+          <p class="kicker">FAQ</p>
+          <h2 id="faq-title">Common questions.</h2>
+        </div>
+        <div class="faq">
+          <details class="provider">
+            <summary>Do I lose my email?</summary>
+            <div class="provider-body"><p>No, as long as you leave your MX records alone. MX records tell the internet where to deliver your email, and they work separately from the records that point your website.</p></div>
+          </details>
+          <details class="provider">
+            <summary>Does it cost anything?</summary>
+            <div class="provider-body"><p>Not from us. You keep paying your provider for the domain as usual.</p></div>
+          </details>
+          <details class="provider">
+            <summary>What if I stop using it later?</summary>
+            <div class="provider-body"><p>Tell us first so we can disconnect it.</p></div>
+          </details>
+        </div>
+
+        <div class="doc-sign">
+          <p>Questions? <a href="https://goodpagesstudio.github.io/#request">Email us</a> and we'll help.</p>
+          <p class="sign-name">Good Pages Studio</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">Good Pages Studio</p>
+      <p class="footer-meta">Free, open-source websites for charities · <a href="/domains/">Use your own domain</a> · <a href="https://github.com/leo-mcg" target="_blank" rel="noopener">Our code on GitHub</a> · © <span data-year>2026</span></p>
+    </div>
+  </footer>
+</body>
+</html>
